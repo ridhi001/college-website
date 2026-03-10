@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal — KIIT University</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Mobile sidebar toggle -->
+    <button class="sidebar-toggle" id="sidebarToggle" aria-label="Open navigation">&#9776;</button>
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-brand">
+            <div class="sidebar-brand-name">KIIT University</div>
+            <div class="sidebar-brand-sub">Admin Portal</div>
+        </div>
+
+        <div class="sidebar-section-label">Navigation</div>
+        <nav class="sidebar-nav">
+            <ul>
+                <li class="sidebar-nav-item">
+                    <a href="index.html#home" class="sidebar-nav-link">
+                        <span class="nav-icon">⌂</span> Home
+                    </a>
+                </li>
+                <li class="sidebar-nav-item">
+                    <a href="index.html#about" class="sidebar-nav-link">
+                        <span class="nav-icon">◈</span> About Us
+                    </a>
+                </li>
+                <li class="sidebar-nav-item">
+                    <a href="index.html#courses" class="sidebar-nav-link">
+                        <span class="nav-icon">✦</span> Courses
+                    </a>
+                </li>
+                <li class="sidebar-nav-item">
+                    <a href="index.html#admissions" class="sidebar-nav-link">
+                        <span class="nav-icon">◎</span> Admissions
+                    </a>
+                </li>
+                <li class="sidebar-nav-item">
+                    <a href="student_view.php" class="sidebar-nav-link">
+                        <span class="nav-icon">☑</span> Student View
+                    </a>
+                </li>
+                <li class="sidebar-nav-item">
+                    <a href="admin.html" class="sidebar-nav-link active">
+                        <span class="nav-icon">⚙</span> Admin Panel
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="sidebar-footer">
+            © 2026 KIIT University
+        </div>
+    </aside>
+    <!-- ===================== /SIDEBAR ===================== -->
+
+    <!-- ===================== MAIN CONTENT ===================== -->
+    <div class="main-content">
+
+        <div class="page-topbar">
+            <span class="page-topbar-title">Admin Login</span>
+            <div class="page-topbar-actions">
+                <a href="index.html" class="btn btn-sm btn-outline">← Back to Site</a>
+            </div>
+        </div>
+
+        <div class="page-body"
+            style="display:flex; align-items:center; justify-content:center; min-height: calc(100vh - 60px);">
+
+            <div class="auth-card">
+                <div class="auth-card-header">
+                    <div class="auth-card-logo">KIIT University</div>
+                    <h2 class="auth-card-title">Admin Portal</h2>
+                    <p class="auth-card-sub">Restricted access. Enter your credentials to continue.</p>
+                </div>
+
+                <!-- form action="login.php" and field names preserved -->
+                <form action="login.php" method="POST">
+                    <div class="form-group">
+                        <label class="form-label" for="username">Username / ID</label>
+                        <input class="form-input" type="text" id="username" name="username" placeholder="Enter Admin ID"
+                            required autocomplete="username">
+                    </div>
+                    <div class="form-group" style="margin-bottom: var(--space-lg);">
+                        <label class="form-label" for="password">Password</label>
+                        <input class="form-input" type="password" id="password" name="password" placeholder="••••••••"
+                            required autocomplete="current-password">
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Secure Login</button>
+                    <div style="text-align:center; margin-top:16px;">
+                        <a href="#" style="font-size:0.8rem; color:var(--color-text-muted);">Forgot Password?</a>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <div class="footer-brand">KIIT — Kalinga Institute of Industrial Technology</div>
+                <div class="footer-copy">© 2026 KIIT University · Bhubaneswar, Odisha, India</div>
+            </div>
+        </footer>
+
+    </div>
+    <!-- ===================== /MAIN CONTENT ===================== -->
+
+    <script>
+        const sidebar = document.getElementById('sidebar');
+        const overlay = document.getElementById('sidebarOverlay');
+        const toggle = document.getElementById('sidebarToggle');
+        toggle.addEventListener('click', () => { sidebar.classList.add('open'); overlay.classList.add('visible'); });
+        overlay.addEventListener('click', () => { sidebar.classList.remove('open'); overlay.classList.remove('visible'); });
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login — KIIT University</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="auth-shell">
+        <div class="auth-card">
+            <div class="auth-card-header">
+                <div class="auth-card-logo">KIIT University</div>
+                <h1 class="auth-card-title">Admin Access</h1>
+                <p class="auth-card-sub">Enter your credentials to manage the portal.</p>
+            </div>
+
+            <!-- form action="login.php" and field names preserved -->
+            <form action="login.php" method="POST">
+                <div class="form-group">
+                    <label class="form-label" for="username">Username</label>
+                    <input class="form-input" type="text" name="username" id="username" placeholder="Enter username"
+                        required autocomplete="username">
+                </div>
+                <div class="form-group" style="margin-bottom: var(--space-lg);">
+                    <label class="form-label" for="password">Password</label>
+                    <input class="form-input" type="password" name="password" id="password" placeholder="Enter password"
+                        required autocomplete="current-password">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Secure Login</button>
+            </form>
+
+            <div style="text-align:center; margin-top:20px;">
+                <a href="index.html" style="font-size:0.8rem; color:var(--color-text-muted);">← Back to Site</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
