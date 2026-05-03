@@ -44,7 +44,7 @@
     <div class="sidebar-footer">© 2026 KIIT University</div>
   </aside>
 
-  <!-- MAIN CONTENT -->
+  <-- MAIN CONTENT -->
   <div class="main-content">
     <div class="page-topbar">
       <span class="page-topbar-title">Contact Submissions</span>
